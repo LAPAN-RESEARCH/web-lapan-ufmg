@@ -5,7 +5,7 @@ import {
   buildEventSummary,
   formatDatePtBR,
   getEventAttendanceMode,
-  getEventStatus,
+  toCalendarDate,
 } from "../../lib/content-helpers";
 import { buildAbsoluteUrl, buildAssetUrl, getBaseUrl } from "../../lib/geo";
 import { siteName } from "../../lib/site";
@@ -35,10 +35,10 @@ const structuredData = [
     url: canonicalUrl,
     name: evento.data.titulo,
     description: resumo,
-    startDate: evento.data.data.toISOString(),
-    endDate: (evento.data.fim ?? evento.data.data).toISOString(),
+    startDate: toCalendarDate(evento.data.data),
+    endDate: toCalendarDate(evento.data.fim ?? evento.data.data),
     eventAttendanceMode: getEventAttendanceMode(evento.data.modo),
-    eventStatus: getEventStatus(evento.data.data, evento.data.fim),
+    eventStatus: "https://schema.org/EventScheduled",
     image: image ? [image] : undefined,
     organizer:
       evento.data.organizadores.length > 0
@@ -98,17 +98,30 @@ const structuredData = [
         </p>
       </div>
 
-      {evento.data.link && (
-        <div class="mt-10">
-          <a
-            href={evento.data.link}
-            target="_blank"
-            rel="noreferrer"
-            class="btn-primary text-xs uppercase tracking-widest py-4 px-8 inline-flex items-center gap-2"
-          >
-            Acessar Site do Evento
-            <span class="material-symbols-outlined text-sm" data-icon="open_in_new">open_in_new</span>
-          </a>
+      {(evento.data.link || evento.data.canalYoutube) && (
+        <div class="mt-10 flex flex-wrap gap-4">
+          {evento.data.canalYoutube && (
+            <a
+              href={evento.data.canalYoutube}
+              target="_blank"
+              rel="noreferrer"
+              class="btn-primary text-xs uppercase tracking-widest py-4 px-8 inline-flex items-center gap-2"
+            >
+              Assistir aos vídeos no YouTube
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_new</span>
+            </a>
+          )}
+          {evento.data.link && (
+            <a
+              href={evento.data.link}
+              target="_blank"
+              rel="noreferrer"
+              class="btn-primary text-xs uppercase tracking-widest py-4 px-8 inline-flex items-center gap-2"
+            >
+              Acessar site do evento
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_new</span>
+            </a>
+          )}
         </div>
       )}
     </div>

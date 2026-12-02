@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { siteName } from "../lib/site";
 
 const projetos = await getCollection("projects");
 const emAndamento = projetos.filter((projeto) => projeto.data.status === "Em andamento");
@@ -8,15 +9,14 @@ const concluidos = projetos.filter((projeto) => projeto.data.status === "Conclu�
 ---
 
 <BaseLayout
-  title="Projetos | Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)"
-  description="Visão geral dos projetos do Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)."
+  title={`Projetos | ${siteName}`}
+  description={`Visão geral dos projetos do ${siteName}.`}
 >
   <section class="mb-16">
     <p class="text-xs font-black uppercase tracking-[0.2em] text-primary mb-3">Linhas de Atuação</p>
     <h1 class="text-4xl text-on-surface sm:text-6xl font-black tracking-tighter leading-tight">Projetos</h1>
     <p class="mt-6 max-w-3xl text-lg leading-relaxed text-on-surface-variant/80">
-      Os projetos do Laboratório de Pesquisa Aplicada à Neurociências da
-      Visão (LAPAN) foram organizados para transformar perguntas de pesquisa em
+      Os projetos do {siteName} foram organizados para transformar perguntas de pesquisa em
       respostas aplicáveis ao cuidado, à leitura e à aprendizagem. Nesta área,
       você pode navegar entre os estudos em andamento e os já concluídos.
     </p>

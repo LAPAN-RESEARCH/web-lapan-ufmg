@@ -1,5 +1,5 @@
 ---
-titulo: Neuronal dynamics across the sleep- wake cycle within the owl visual wulst
+titulo: Neuronal dynamics across the sleep-wake cycle within the owl visual wulst
 resumo: Investiga usando a coruja buraqueira como organismo-modelo, o papel do wulst visual e da via retino- talamofugal na gênese da atividade elétrica mesoscópica associada ao ciclo sono-vigília.
 descricao: Investigar, usando a coruja buraqueira como organismo-modelo, o papel do wulst visual e da via retino- talamofugal na gênese da atividade elétrica mesoscópica associada ao ciclo sono-vigília. Investigar os mecanismos de regulação homeostática ocorrendo a nível sináptico durante o sono.
 impacto: O projeto contribui para o avanço de estudos sobre processamento visual no contexto do LAPAN.

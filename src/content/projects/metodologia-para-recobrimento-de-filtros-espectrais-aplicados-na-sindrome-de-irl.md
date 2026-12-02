@@ -1,5 +1,5 @@
 ---
-titulo: Metodologia para recobrimento de filtros espectrais aplicados na síndrome de irlen, utilizando pulverização catódica
+titulo: Metodologia para recobrimento de filtros espectrais aplicados na síndrome de Irlen, utilizando pulverização catódica
 resumo: Desenvolve metodologia de recobrimento por deposição catódica para ser utilizado em filtros / lentes ópticas.
 descricao: Desenvolvimento de metodologia de recobrimento por deposição catódica para ser utilizado em filtros / lentes ópticas.
 impacto: O projeto contribui para o avanço de estudos sobre METODOLOGIA PARA RECOBRIMENTO DE FILTROS ESPECTRAIS APLICADOS NA SÍNDROME DE IRLEN, UTILIZANDO PULVERIZAÇÃO CATÓDICA no contexto do LAPAN.

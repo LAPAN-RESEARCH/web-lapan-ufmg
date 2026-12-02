@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { siteName } from "../lib/site";
 import publicacoesBrutas from "../../content/zotero.json";
 import {
   agruparPublicacoesPorAno,
@@ -11,8 +12,8 @@ const publicacoesPorAno = agruparPublicacoesPorAno(publicacoes);
 ---
 
 <BaseLayout
-  title="Publicações | Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)"
-  description="Publicações científicas do Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN), agrupadas por ano."
+  title={`Publicações | ${siteName}`}
+  description={`Publicações científicas do ${siteName}, agrupadas por ano.`}
 >
   <section class="mb-16">
     <p class="text-xs font-black uppercase tracking-[0.2em] text-primary mb-3">Produção científica</p>

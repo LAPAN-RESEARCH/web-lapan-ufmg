@@ -83,6 +83,7 @@ const events = defineCollection({
     modo: z.enum(["Presencial", "Online", "Híbrido"]).default("Presencial"),
     ultimaRevisao: anoOuDataSchema.optional(),
     link: z.url().optional(),
+    canalYoutube: safeHttpUrlSchema.optional(),
     imagem: z.string().optional(),
   }),
 });

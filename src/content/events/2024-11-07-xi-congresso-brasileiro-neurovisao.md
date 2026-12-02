@@ -10,7 +10,7 @@ organizadores:
   - "LAPAN"
 instituicoes:
   - "Escola de Engenharia da UFMG"
-  - "Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)"
+  - "Laboratório de Pesquisa Aplicada à Neurociências da Visão (LAPAN)"
 temas:
   - "Neurovisão"
   - "Pesquisa aplicada"

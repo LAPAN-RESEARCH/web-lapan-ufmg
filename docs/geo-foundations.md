@@ -144,7 +144,7 @@ Estrutura resumida:
 {
   "@context": "https://schema.org",
   "@type": "ResearchOrganization",
-  "name": "Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)",
+  "name": "Laboratório de Pesquisa Aplicada à Neurociências da Visão (LAPAN)",
   "foundingDate": "2009",
   "email": "contato@...",
   "telephone": "+55 31 ...",

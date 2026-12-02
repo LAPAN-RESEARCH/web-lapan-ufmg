@@ -8,7 +8,18 @@ export const formatDatePtBR = (
     month: "long",
     year: "numeric",
   },
-) => new Intl.DateTimeFormat("pt-BR", options).format(date);
+) => new Intl.DateTimeFormat("pt-BR", { ...options, timeZone: "UTC" }).format(date);
+
+export const toCalendarDate = (date: Date) => date.toISOString().slice(0, 10);
+
+export const getTodayInBrazil = () =>
+  new Intl.DateTimeFormat("sv-SE", { timeZone: "America/Sao_Paulo" }).format(new Date());
+
+export const getEventStatus = (startDate: Date, endDate: Date | undefined, today: string) => {
+  if (toCalendarDate(endDate ?? startDate) < today) return "Realizado";
+  if (toCalendarDate(startDate) > today) return "Próximo";
+  return "Em andamento";
+};
 
 export const buildPersonSummary = (person: {
   resumoCurto?: string;
@@ -35,15 +46,4 @@ export const getEventAttendanceMode = (mode?: string) => {
   }
 
   return "https://schema.org/OfflineEventAttendanceMode";
-};
-
-export const getEventStatus = (startDate: Date, endDate?: Date) => {
-  const now = new Date();
-  const normalizedEndDate = endDate ?? startDate;
-
-  if (normalizedEndDate.getTime() < now.getTime()) {
-    return "https://schema.org/EventCompleted";
-  }
-
-  return "https://schema.org/EventScheduled";
 };

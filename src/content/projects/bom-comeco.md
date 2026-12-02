@@ -15,7 +15,7 @@ achadosPrincipais:
   - A articulação entre saúde e educação amplia a capacidade de reconhecer sinais visuais precocemente.
   - Triagem e encaminhamento qualificado reduzem atrasos na identificação de dificuldades com impacto escolar.
 instituicoes:
-  - Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)
+  - Laboratório de Pesquisa Aplicada à Neurociências da Visão (LAPAN)
   - Hospital de Olhos Dr. Ricardo Guimarães (HOlhos)
   - Universidade Federal de Minas Gerais (UFMG)
 populacao: Crianças e adolescentes em idade escolar, com foco em leitura, atenção e aprendizagem.

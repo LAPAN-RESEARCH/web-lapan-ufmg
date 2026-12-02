@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { siteName } from "../../lib/site";
 import {
   missaoCompleta,
   missaoCurta,
@@ -8,15 +9,15 @@ import {
 ---
 
 <BaseLayout
-  title="Missão e valores | Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)"
-  description="Missão e valores do Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)."
+  title={`Missão e valores | ${siteName}`}
+  description={`Missão e valores do ${siteName}.`}
 >
   <section class="mb-16">
     <p class="text-xs font-black uppercase tracking-[0.2em] text-primary mb-3">Identidade Institucional</p>
     <h1 class="text-4xl text-on-surface sm:text-6xl font-black tracking-tighter leading-tight">Missão e Valores</h1>
     <p class="mt-6 max-w-3xl text-lg leading-relaxed text-on-surface-variant/80">
-      O Laboratório de Pesquisa Aplicada à Neurociências da Visão (LAPAN)
-      organizou sua atuação para aproximar pesquisa, cuidado e impacto social.
+      O {siteName}
+      aproxima pesquisa, cuidado e impacto social.
       Sua missão institucional é traduzir conhecimento em decisões mais
       seguras para a saúde, a educação e a qualidade de vida.
     </p>

@@ -1,7 +1,7 @@
 export const fallbackSiteUrl = "https://lapan.com.br";
 
 export const siteName =
-  "Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)";
+  "Laboratório de Pesquisa Aplicada à Neurociências da Visão (LAPAN)";
 export const siteShortName = "LAPAN";
 export const siteDescription =
   "Laboratório acadêmico dedicado à pesquisa aplicada em neurociências da visão, com foco em leitura, aprendizagem, avaliação funcional e inovação em saúde.";
@@ -17,9 +17,9 @@ export const socialProfiles = {
 
 export const address = {
   streetAddress: "Rua da Paisagem, 220 - Vila da Serra",
-  addressLocality: "Belo Horizonte",
+  addressLocality: "Nova Lima",
   addressRegion: "MG",
-  postalCode: "30720-600",
+  postalCode: "34006-059",
   addressCountry: "BR",
 };
 

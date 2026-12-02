@@ -1381,14 +1381,13 @@
     "issued": {
       "date-parts": [
         [
-          2018
+          2017
         ]
       ]
     },
     "publisher": "Editora UFMG",
     "publisher-place": "Belo Horizonte, MG",
-    "DOI": "https://lapan.com.br/wp-content/uploads/2018/08/Ebook-Lapan.zip",
-    "URL": "https://lapan.com.br/wp-content/uploads/2018/08/Ebook-Lapan.zip"
+    "URL": "https://hdl.handle.net/1843/77336"
   },
   {
     "id": "leaodanielamaggionipereira2018_EfeitosUsoLaminas",
@@ -2678,7 +2677,7 @@
   {
     "id": "guzman2010_TextoTremeInvestigacao",
     "type": "thesis",
-    "title": "O texto treme? Investigação sobre as possíveis causas do estresse visual ou síndrome de irlen",
+    "title": "O texto treme? Investigação sobre as possíveis causas do estresse visual ou síndrome de Irlen",
     "author": [
 	    {
 		    "family": "Guzmán",
@@ -2688,14 +2687,13 @@
     "issued": {
 	    "date-parts": [
 		    [
-			    "2010"
+			    "2019"
 		    ]
 	    ]
     },
     "DOI": "10.11606/t.3.2019.tde-14012021-100323",
     "publisher": "Universidade de São Paulo",
-    "source": "teses.usp.br",
-    "URL": "/docs/publicacoes/Guzman2010_OTextoTremeInvestig.pdf"
+    "source": "teses.usp.br"
   }
 ]
 

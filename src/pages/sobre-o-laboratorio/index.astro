@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { siteName } from "../../lib/site";
 
 const secoes = [
   {
@@ -26,19 +27,19 @@ const secoes = [
 ---
 
 <BaseLayout
-  title="Sobre o Laboratório | Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)"
-  description="Visão geral institucional do Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)."
+  title={`Sobre o Laboratório | ${siteName}`}
+  description={`Visão geral institucional do ${siteName}.`}
 >
   <section class="grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-center mb-16">
     <div class="animate-on-scroll">
       <p class="text-xs font-black uppercase tracking-[0.2em] text-primary mb-3">Institucional</p>
       <h1 class="text-4xl text-on-surface sm:text-6xl font-black tracking-tighter leading-tight">Sobre o Laboratório</h1>
       <p class="mt-6 max-w-3xl text-lg leading-relaxed text-on-surface-variant/90 font-medium">
-        O Laboratório de Pesquisa Aplicada à Neurociências da Visão (LAPAN)
-        transformou pesquisa em soluções para identificar alterações visuais que
+        O {siteName}
+        desenvolve soluções para identificar alterações visuais que
         podem impactar leitura, aprendizagem e desenvolvimento. Nesta seção,
         você encontra os principais pontos da identidade institucional, da
-        história e da infraestrutura que sustentaram esse trabalho.
+        história e da infraestrutura que sustentam esse trabalho.
       </p>
     </div>
 

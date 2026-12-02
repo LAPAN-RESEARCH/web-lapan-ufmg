@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { siteName } from "../../lib/site";
 
 const linhasPesquisa = [
   {
@@ -21,14 +22,14 @@ const linhasPesquisa = [
 ---
 
 <BaseLayout
-  title="Linhas de pesquisa | Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)"
-  description="Linhas de pesquisa do Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)."
+  title={`Linhas de pesquisa | ${siteName}`}
+  description={`Linhas de pesquisa do ${siteName}.`}
 >
   <section class="mb-16">
     <p class="text-xs font-black uppercase tracking-[0.2em] text-primary mb-3">Agenda Científica</p>
     <h1 class="text-4xl text-on-surface sm:text-6xl font-black tracking-tighter leading-tight">Linhas de Pesquisa</h1>
     <p class="mt-6 max-w-3xl text-lg leading-relaxed text-on-surface-variant/80">
-      O Laboratório de Pesquisa Aplicada à Neurociências da Visão (LAPAN)
+      O {siteName}
       estruturou sua agenda científica em frentes voltadas a problemas concretos
       de leitura, percepção e avaliação visual. Em comum, todas buscaram gerar
       evidências úteis para o cuidado e para a aprendizagem.

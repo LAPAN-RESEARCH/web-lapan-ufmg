@@ -128,25 +128,25 @@ Criar banner horizontal 16:9 para o projeto "Influência da Visão sobre a Cinem
 
 Criar banner horizontal 16:9 para o projeto "Influência do bloqueio espectral seletivo da luz sobre a cinemática corporal de indivíduos com Estresse Visual". Mostrar pessoa lendo com elementos visuais sutis sobrepostos, movimentos oculares e sinais de processamento visual em destaque. Estilo editorial-científico contemporâneo, composição sofisticada, iluminação realista, sensação de inovação e impacto social, paleta refinada, sem humor, sem caricatura, sem texto, sem logotipos, alta definição.
 
-## Mecanismos de georeferenciamento da memoria retinotópica da abelha
+## Mecanismos de georreferenciamento da memória retinotópica da abelha
 
-Criar banner horizontal 16:9 para o projeto "Mecanismos de georeferenciamento da memoria retinotópica da abelha". Mostrar macro de uma abelha Apis mellifera com destaque para olhos compostos e circuitos neurais luminosos, em contexto de neurociência visual. Estilo editorial-científico contemporâneo, composição sofisticada, iluminação realista, sensação de inovação e impacto social, paleta refinada, sem humor, sem caricatura, sem texto, sem logotipos, alta definição.
+Criar banner horizontal 16:9 para o projeto "Mecanismos de georreferenciamento da memória retinotópica da abelha". Mostrar macro de uma abelha Apis mellifera com destaque para olhos compostos e circuitos neurais luminosos, em contexto de neurociência visual. Estilo editorial-científico contemporâneo, composição sofisticada, iluminação realista, sensação de inovação e impacto social, paleta refinada, sem humor, sem caricatura, sem texto, sem logotipos, alta definição.
 
-## Metodologia para recobrimento de filtros espectrais aplicados na síndrome de irlen, utilizando pulverização catódica
+## Metodologia para recobrimento de filtros espectrais aplicados na síndrome de Irlen, utilizando pulverização catódica
 
-Criar banner horizontal 16:9 para o projeto "Metodologia para recobrimento de filtros espectrais aplicados na síndrome de irlen, utilizando pulverização catódica". Mostrar lâminas espectrais translúcidas, página de leitura e feixes de luz coloridos com estética científica e precisa. Estilo editorial-científico contemporâneo, composição sofisticada, iluminação realista, sensação de inovação e impacto social, paleta refinada, sem humor, sem caricatura, sem texto, sem logotipos, alta definição.
+Criar banner horizontal 16:9 para o projeto "Metodologia para recobrimento de filtros espectrais aplicados na síndrome de Irlen, utilizando pulverização catódica". Mostrar lâminas espectrais translúcidas, página de leitura e feixes de luz coloridos com estética científica e precisa. Estilo editorial-científico contemporâneo, composição sofisticada, iluminação realista, sensação de inovação e impacto social, paleta refinada, sem humor, sem caricatura, sem texto, sem logotipos, alta definição.
 
 ## Multiscale neuronal mechanisms underlying visual processing in cortical-like structures: a comparative perspective between birds and mammals
 
 Criar banner horizontal 16:9 para o projeto "Multiscale neuronal mechanisms underlying visual processing in cortical-like structures: a comparative perspective between birds and mammals". Mostrar laboratório contemporâneo com elementos de visão, saúde e tecnologia, enfatizando inovação científica e impacto social. Estilo editorial-científico contemporâneo, composição sofisticada, iluminação realista, sensação de inovação e impacto social, paleta refinada, sem humor, sem caricatura, sem texto, sem logotipos, alta definição.
 
-## Neuronal dynamics across the sleep- wake cycle within the owl visual wulst
+## Neuronal dynamics across the sleep-wake cycle within the owl visual wulst
 
-Criar banner horizontal 16:9 para o projeto "Neuronal dynamics across the sleep- wake cycle within the owl visual wulst". Mostrar coruja em ambiente científico com foco nos olhos e em mapas neurais luminosos, sugerindo percepção visual avançada. Estilo editorial-científico contemporâneo, composição sofisticada, iluminação realista, sensação de inovação e impacto social, paleta refinada, sem humor, sem caricatura, sem texto, sem logotipos, alta definição.
+Criar banner horizontal 16:9 para o projeto "Neuronal dynamics across the sleep-wake cycle within the owl visual wulst". Mostrar coruja em ambiente científico com foco nos olhos e em mapas neurais luminosos, sugerindo percepção visual avançada. Estilo editorial-científico contemporâneo, composição sofisticada, iluminação realista, sensação de inovação e impacto social, paleta refinada, sem humor, sem caricatura, sem texto, sem logotipos, alta definição.
 
-## Orientação para pais: estimulando a linguagem do nascimento à idade pré- escolar
+## Orientação para pais: estimulando a linguagem do nascimento à idade pré-escolar
 
-Criar banner horizontal 16:9 para o projeto "Orientação para pais: estimulando a linguagem do nascimento à idade pré- escolar". Mostrar laboratório contemporâneo com elementos de visão, saúde e tecnologia, enfatizando inovação científica e impacto social. Estilo editorial-científico contemporâneo, composição sofisticada, iluminação realista, sensação de inovação e impacto social, paleta refinada, sem humor, sem caricatura, sem texto, sem logotipos, alta definição.
+Criar banner horizontal 16:9 para o projeto "Orientação para pais: estimulando a linguagem do nascimento à idade pré-escolar". Mostrar laboratório contemporâneo com elementos de visão, saúde e tecnologia, enfatizando inovação científica e impacto social. Estilo editorial-científico contemporâneo, composição sofisticada, iluminação realista, sensação de inovação e impacto social, paleta refinada, sem humor, sem caricatura, sem texto, sem logotipos, alta definição.
 
 ## Os efeitos da hipóxia simulada pioram as funções cognitivas, estado de humor e padrão de sono em jovens saudáveis
 
@@ -172,9 +172,9 @@ Criar banner horizontal 16:9 para o projeto "Projeto integrado de pesquisa e ext
 
 Criar banner horizontal 16:9 para o projeto "Rede de Cooperação Científica em Neurociências". Mostrar laboratório contemporâneo com elementos de visão, saúde e tecnologia, enfatizando inovação científica e impacto social. Estilo editorial-científico contemporâneo, composição sofisticada, iluminação realista, sensação de inovação e impacto social, paleta refinada, sem humor, sem caricatura, sem texto, sem logotipos, alta definição.
 
-## Síndrome de irlen: um olhar atendo sobre o funcionamento cerebral durante a leitura
+## Síndrome de Irlen: um olhar atento sobre o funcionamento cerebral durante a leitura
 
-Criar banner horizontal 16:9 para o projeto "Síndrome de irlen: um olhar atendo sobre o funcionamento cerebral durante a leitura". Mostrar pessoa lendo com elementos visuais sutis sobrepostos, movimentos oculares e sinais de processamento visual em destaque. Estilo editorial-científico contemporâneo, composição sofisticada, iluminação realista, sensação de inovação e impacto social, paleta refinada, sem humor, sem caricatura, sem texto, sem logotipos, alta definição.
+Criar banner horizontal 16:9 para o projeto "Síndrome de Irlen: um olhar atento sobre o funcionamento cerebral durante a leitura". Mostrar pessoa lendo com elementos visuais sutis sobrepostos, movimentos oculares e sinais de processamento visual em destaque. Estilo editorial-científico contemporâneo, composição sofisticada, iluminação realista, sensação de inovação e impacto social, paleta refinada, sem humor, sem caricatura, sem texto, sem logotipos, alta definição.
 
 ## Treinamento de pais e professores: prevenção e intervenção nos problemas de aprendizagem da leitura
 

@@ -2,10 +2,14 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { buildAbsoluteUrl, getBaseUrl } from "../lib/geo";
 import { valoresInstitucionais } from "../lib/identidade";
-import { contactEmail, contactPhone, siteName } from "../lib/site";
+import { address, contactEmail, contactPhone, siteName } from "../lib/site";
 
 const formEndpoint = import.meta.env.PUBLIC_CONTACT_FORM_ENDPOINT ?? "";
 const email = contactEmail;
+const localidade = `${address.addressLocality} - ${address.addressRegion}`;
+const mapa = new URL("https://www.google.com/maps");
+mapa.searchParams.set("q", `${address.streetAddress}, ${localidade}, ${address.postalCode}`);
+mapa.searchParams.set("output", "embed");
 const valoresParceria = valoresInstitucionais.filter((valor) =>
   [
     "Transparência e ciência aberta",
@@ -36,8 +40,8 @@ const structuredData = [
 ---
 
 <BaseLayout
-  title="Contato | Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)"
-  description="Página de contato institucional do Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)."
+  title={`Contato | ${siteName}`}
+  description={`Página de contato institucional do ${siteName}.`}
   structuredData={structuredData}
 >
   <section class="grid gap-12 xl:grid-cols-[0.9fr_1.1fr] xl:items-start">
@@ -45,8 +49,7 @@ const structuredData = [
       <p class="text-xs font-black uppercase tracking-[0.2em] text-primary mb-3">Fale conosco</p>
       <h1 class="text-4xl text-on-surface sm:text-6xl font-black tracking-tighter leading-tight">Contato</h1>
       <p class="mt-6 max-w-3xl text-lg leading-relaxed text-on-surface-variant/80">
-        Entre em contato com o Laboratório de Pesquisa Aplicada à
-        Neurociências da Visão (LAPAN) para informações institucionais,
+        Entre em contato com o {siteName} para informações institucionais,
         parcerias e demandas de imprensa.
       </p>
 
@@ -57,8 +60,8 @@ const structuredData = [
             <h2 class="text-xl font-bold text-on-surface">Localização</h2>
           </div>
           <address class="not-italic text-base leading-relaxed text-on-surface-variant/80">
-            Rua da Paisagem, 220 - Vila da Serra<br />
-            Belo Horizonte - MG, CEP 30720-600<br />
+            {address.streetAddress}<br />
+            {localidade}, CEP {address.postalCode}<br />
             Brasil
           </address>
         </div>
@@ -84,7 +87,7 @@ const structuredData = [
       <div class="mt-12 overflow-hidden rounded-3xl border border-outline-variant/30 bg-surface-container-low shadow-2xl">
         <iframe
           title="Mapa do endereço do laboratório"
-          src="https://www.google.com/maps?q=Rua+da+Paisagem,+220,+Vila+da+Serra,+Belo+Horizonte,+MG,+30720-600&output=embed"
+          src={mapa.toString()}
           class="h-[400px] w-full opacity-90"
           loading="lazy"
           referrerpolicy="no-referrer-when-downgrade"

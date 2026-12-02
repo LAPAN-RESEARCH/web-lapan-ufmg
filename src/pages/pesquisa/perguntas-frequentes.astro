@@ -1,11 +1,12 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { siteName } from "../../lib/site";
 
 const faqs = [
   {
-    pergunta: "O que o laboratório pesquisava?",
+    pergunta: "O que o laboratório pesquisa?",
     resposta:
-      "O Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN) pesquisava como alterações visuais e perceptuais podiam afetar leitura, aprendizagem, conforto visual e desenvolvimento.",
+      `O ${siteName} investiga como alterações visuais e perceptuais podem afetar a leitura, a aprendizagem, o conforto visual e o desenvolvimento.`,
   },
   {
     pergunta: "O que significa Neurovisão neste contexto?",
@@ -13,9 +14,9 @@ const faqs = [
       "No site, Neurovisão é usada como forma contextual de se referir às Neurociências da Visão, ou seja, ao estudo de como o sistema visual funciona em interação com cérebro, percepção e comportamento.",
   },
   {
-    pergunta: "Quem podia se beneficiar desse tipo de pesquisa?",
+    pergunta: "Quem pode se beneficiar desse tipo de pesquisa?",
     resposta:
-      "Crianças em fase escolar, famílias, profissionais de saúde, profissionais da educação e gestores públicos podiam se beneficiar de métodos que ajudavam a reconhecer sinais mais cedo e orientar intervenções adequadas.",
+      "Crianças em fase escolar, famílias, profissionais da saúde e da educação e gestores públicos podem se beneficiar de métodos que ajudam a reconhecer sinais mais cedo e orientar intervenções.",
   },
   {
     pergunta: "Triagem substitui consulta oftalmológica?",
@@ -23,7 +24,7 @@ const faqs = [
       "Não. Triagem ajuda a identificar sinais de alerta e a priorizar encaminhamentos, mas não substitui avaliação clínica completa.",
   },
   {
-    pergunta: "O laboratório atendia diretamente o público pelo site?",
+    pergunta: "Como entrar em contato com o laboratório?",
     resposta:
       "O site apresenta a atuação institucional, as pesquisas e os projetos. Para contatos e encaminhamentos institucionais, o caminho indicado é a página de contato.",
   },
@@ -31,14 +32,14 @@ const faqs = [
 ---
 
 <BaseLayout
-  title="Perguntas frequentes | Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)"
-  description="Perguntas frequentes sobre o Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)."
+  title={`Perguntas frequentes | ${siteName}`}
+  description={`Perguntas frequentes sobre o ${siteName}.`}
 >
   <section class="mb-16">
     <p class="text-xs font-black uppercase tracking-[0.2em] text-primary mb-3">Suporte e Conhecimento</p>
     <h1 class="text-4xl text-on-surface sm:text-6xl font-black tracking-tighter leading-tight">Perguntas Frequentes</h1>
     <p class="mt-6 max-w-3xl text-lg leading-relaxed text-on-surface-variant/80">
-      Esta seção reúne respostas fundamentais sobre o Laboratório de Pesquisa Aplicada à Neurociências da Visão (LAPAN), seu foco científico e utilidade prática na sociedade.
+      Esta seção reúne respostas fundamentais sobre o {siteName}, seu foco científico e utilidade prática na sociedade.
     </p>
   </section>
 

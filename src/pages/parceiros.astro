@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { siteName } from "../lib/site";
 
 const fundadores = [
   {
@@ -32,8 +33,8 @@ const semBorda = new Set(["Laboratório de Neurodinâmica da Visão - LANEV"]);
 ---
 
 <BaseLayout
-  title="Parceiros | Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)"
-  description="Rede de fundadores, parceiros e apoiadores do Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)."
+  title={`Parceiros | ${siteName}`}
+  description={`Rede de fundadores, parceiros e apoiadores do ${siteName}.`}
 >
   <section class="mb-16">
     <p class="text-xs font-black uppercase tracking-[0.2em] text-primary mb-3">Rede de Colaboração</p>

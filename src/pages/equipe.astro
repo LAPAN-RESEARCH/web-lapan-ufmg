@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { siteName } from "../lib/site";
 import { buildPersonSummary } from "../lib/content-helpers";
 
 const ordemTipos = [
@@ -95,15 +96,15 @@ const fraseImpacto = (cargo: string, tipo: string) => {
 ---
 
 <BaseLayout
-  title="Equipe | Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)"
-  description="Equipe do Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN), organizada por nível e função acadêmica."
+  title={`Equipe | ${siteName}`}
+  description={`Equipe do ${siteName}, organizada por nível e função acadêmica.`}
 >
   <section class="mb-16">
     <p class="text-xs font-black uppercase tracking-[0.2em] text-primary mb-3">Pessoas</p>
     <h1 class="text-4xl text-on-surface sm:text-6xl font-black tracking-tighter leading-tight">Equipe</h1>
     <p class="mt-6 max-w-3xl text-lg leading-relaxed text-on-surface-variant/80">
       Conheça pesquisadoras, pesquisadores, colaboradoras e colaboradores do
-      Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN).
+      {siteName}.
     </p>
   </section>
 

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { siteName } from "../../lib/site";
 
 const metodologias = [
   {
@@ -26,14 +27,14 @@ const metodologias = [
 ---
 
 <BaseLayout
-  title="Metodologias | Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)"
-  description="Metodologias de pesquisa do Laboratório de Pesquisa Aplicação à Neurociências da Visão (LAPAN)."
+  title={`Metodologias | ${siteName}`}
+  description={`Metodologias de pesquisa do ${siteName}.`}
 >
   <section class="mb-16">
     <p class="text-xs font-black uppercase tracking-[0.2em] text-primary mb-3">Protocolos e Técnicas</p>
     <h1 class="text-4xl text-on-surface sm:text-6xl font-black tracking-tighter leading-tight">Metodologias</h1>
     <p class="mt-6 max-w-3xl text-lg leading-relaxed text-on-surface-variant/90 font-medium">
-      O Laboratório de Pesquisa Aplicada à Neurociências da Visão (LAPAN)
+      O {siteName}
       combina métodos clínicos, instrumentais e epidemiológicos para produzir
       resultados sólidos, unindo rigor científico e aplicabilidade.
     </p>

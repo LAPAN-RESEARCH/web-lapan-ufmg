@@ -97,6 +97,7 @@ collections:
       - { label: "Modalidade", name: "modo", widget: "select", options: ["Presencial", "Online", "Híbrido"], required: false, default: "Presencial" }
       - { label: "Última revisão", name: "ultimaRevisao", widget: "string", required: false, hint: "Use AAAA ou AAAA-MM-DD" }
       - { label: "Link (opcional)", name: "link", widget: "string", required: false }
+      - { label: "Canal no YouTube (opcional)", name: "canalYoutube", widget: "string", required: false }
       - { label: "Imagem (opcional)", name: "imagem", widget: "image", required: false }
 
   - name: "projects"
