@@ -84,6 +84,7 @@ const events = defineCollection({
     ultimaRevisao: anoOuDataSchema.optional(),
     link: z.url().optional(),
     canalYoutube: safeHttpUrlSchema.optional(),
+    emailRsvp: z.email().optional(),
     imagem: z.string().optional(),
   }),
 });

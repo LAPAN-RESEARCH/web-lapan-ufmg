@@ -55,6 +55,8 @@ export const autores = [
   },
 ];
 
+export const lancamentoNaLivrariaId = "2026-12-10-lancamento-visao-alem-de-20-20";
+
 export const midias = {
   entrevista: "https://www.youtube.com/live/K11bLk8cLa0?t=4575",
   artigo:

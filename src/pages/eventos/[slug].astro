@@ -1,10 +1,13 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { lancamentoNaLivrariaId } from "../../data/livro";
 import {
   buildEventSummary,
   formatDatePtBR,
   getEventAttendanceMode,
+  getEventStatus,
+  getTodayInBrazil,
   toCalendarDate,
 } from "../../lib/content-helpers";
 import { buildAbsoluteUrl, buildAssetUrl, getBaseUrl } from "../../lib/geo";
@@ -20,6 +23,12 @@ export async function getStaticPaths() {
 }
 
 const { evento } = Astro.props;
+const conviteDoLivro = evento.id === lancamentoNaLivrariaId;
+const emailRsvp = evento.data.emailRsvp;
+const rsvpLink = emailRsvp &&
+  getEventStatus(evento.data.data, evento.data.fim, getTodayInBrazil()) !== "Realizado"
+  ? `mailto:${emailRsvp}?subject=${encodeURIComponent(`Confirmação de presença – ${evento.data.titulo}`)}`
+  : undefined;
 const baseUrl = getBaseUrl(Astro.site);
 const canonicalUrl = buildAbsoluteUrl(Astro.url.pathname, baseUrl);
 const resumo = buildEventSummary(evento.data);
@@ -93,13 +102,26 @@ const structuredData = [
         <p class="text-xl leading-relaxed text-on-surface-variant/90 font-medium mb-6">
           {resumo}
         </p>
-        <p class="text-base leading-relaxed text-on-surface-variant/80">
+        <p class="whitespace-pre-line text-base leading-relaxed text-on-surface-variant/80">
           {evento.data.descricao}
         </p>
       </div>
 
-      {(evento.data.link || evento.data.canalYoutube) && (
+      {(evento.data.link || evento.data.canalYoutube || rsvpLink || conviteDoLivro) && (
         <div class="mt-10 flex flex-wrap gap-4">
+          {rsvpLink && (
+            <a
+              href={rsvpLink}
+              class="btn-primary text-xs uppercase tracking-widest py-4 px-8 inline-flex items-center gap-2"
+            >
+              Confirmar presença por e-mail
+            </a>
+          )}
+          {conviteDoLivro && (
+            <a href="/livro/" class="inline-flex items-center px-2 py-4 text-sm font-bold text-primary underline underline-offset-4">
+              Conheça o livro
+            </a>
+          )}
           {evento.data.canalYoutube && (
             <a
               href={evento.data.canalYoutube}
@@ -124,6 +146,7 @@ const structuredData = [
           )}
         </div>
       )}
+      {rsvpLink && <p class="mt-4 text-sm text-on-surface-variant">{emailRsvp}</p>}
     </div>
 
     <aside class="animate-on-scroll delay-200">
@@ -171,10 +194,28 @@ const structuredData = [
           )}
         </dl>
       </div>
+
+      {conviteDoLivro && evento.data.imagem && (
+        <a
+          href={evento.data.imagem}
+          aria-label="Abrir a arte do convite em tamanho original"
+          class="mt-8 mx-auto block w-full max-w-sm overflow-hidden rounded-2xl border border-outline-variant/30"
+        >
+          <img
+            src={evento.data.imagem}
+            alt="Arte do convite de lançamento de Visão Além de 20/20, com a capa do livro em fundo azul."
+            width="900"
+            height="1600"
+            class="h-auto w-full"
+            loading="lazy"
+            decoding="async"
+          />
+        </a>
+      )}
     </aside>
   </section>
 
-  {evento.data.imagem && (
+  {evento.data.imagem && !conviteDoLivro && (
     <section class="pt-24 animate-on-scroll">
       <figure class="relative overflow-hidden rounded-[2rem] border border-outline-variant/30 bg-surface-container-low shadow-2xl group">
         <img
